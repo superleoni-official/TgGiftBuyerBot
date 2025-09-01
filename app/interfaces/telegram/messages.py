@@ -102,8 +102,9 @@ MESSAGES = {
             "Напиши /start для запуска бота.\n"
             "Разработчик не занимается хостингом бота!\n"
             "По вопросам пользования чужим ботом не писать!\n\n"
-            "TG: @neverbeentoxic\n"
-            "Github: https://github.com/neverwasbored/TgGiftBuyerBot"
+            "TG: @super_leoni_official\n"
+            "TG CHANELL: ElliDi_youtube"
+            #"Github: https://github.com/neverwasbored/TgGiftBuyerBot"
         ),
         "unknown_command": "Неизвестная команда.",
         "cancelled": "Действие отменено.",
@@ -191,8 +192,9 @@ MESSAGES = {
             "Type /start to launch the bot.\n"
             "The developer does not provide bot hosting!\n"
             "Do not write about using someone else's bot!\n\n"
-            "TG: @neverbeentoxic\n"
-            "Github: https://github.com/neverwasbored/TgGiftBuyerBot"
+            "TG: @super_leoni_official\n"
+            "TG CHANELL: ElliDi_youtube"
+            #"Github: https://github.com/neverwasbored/TgGiftBuyerBot"
         ),
         "unknown_command": "Unknown command.",
         "cancelled": "Action cancelled.",
